@@ -1,0 +1,1252 @@
+.msf-filter {
+    --msf-accent: #34A853;
+    color: #1f2937;
+}
+.msf-filter-label {
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+.msf-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.msf-option {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+}
+.msf-option input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.msf-control-ui {
+    --msf-accent: #34A853;
+    width: 18px;
+    height: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    display: inline-grid;
+    place-items: center;
+    background: #fff;
+    flex: 0 0 auto;
+}
+.msf-option input[type=radio]+.msf-control-ui {
+    border-radius: 50%;
+}
+.msf-option input:checked+.msf-control-ui {
+    background: var(--msf-accent);
+    border-color: var(--msf-accent);
+}
+.msf-option input:checked+.msf-control-ui:after {
+    content: '✓';
+    color: #fff;
+    font-size: 12px;
+    line-height: 1;
+}
+.msf-option input[type=radio]:checked+.msf-control-ui:after {
+    content: '';
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #fff;
+}
+.msf-option-count {
+    margin-left: auto;
+    opacity: .62;
+    font-size: .9em;
+}
+.msf-select,.msf-search-wrap,.msf-date-range input,.msf-range-inputs input {
+    width: 100%;
+    min-height: 44px;
+    border: 1px solid #dbe2ea;
+    border-radius: 7px;
+    background: #fff;
+}
+.msf-select {
+    padding: 0 12px;
+}
+.msf-search-wrap {
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+}
+.msf-search-wrap .msf-search {
+    border: 0!important;
+    outline: 0;
+    box-shadow: none;
+    background: transparent;
+    flex: 1;
+    min-width: 0;
+}
+.msf-search-icon {
+    font-size: 21px;
+    margin-right: 8px;
+}
+.msf-search-clear {
+    border: 0;
+    background: transparent;
+    font-size: 21px;
+    cursor: pointer;
+    opacity: .6;
+}
+.msf-date-range {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+.msf-date-range input {
+    padding: 0 11px;
+}
+.msf-range-values {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: .92em;
+}
+.msf-dual-range {
+    position: relative;
+    height: 24px;
+}
+.msf-range-track,.msf-range-fill {
+    position: absolute;
+    height: 5px;
+    left: 0;
+    right: 0;
+    top: 9px;
+    border-radius: 10px;
+    background: #e5e7eb;
+}
+.msf-range-fill {
+    background: #34A853;
+    right: auto;
+}
+.msf-dual-range input[type=range] {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 24px;
+    background: transparent;
+    pointer-events: none;
+    -webkit-appearance: none;
+    appearance: none;
+}
+.msf-dual-range input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #34A853;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 1px #94a3b8;
+    pointer-events: auto;
+    cursor: pointer;
+}
+.msf-range-inputs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+.msf-range-inputs input {
+    padding: 0 10px;
+}
+.msf-rating {
+    display: flex;
+    gap: 4px;
+}
+.msf-rating-star {
+    border: 0;
+    background: transparent;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+    color: #94a3b8;
+    padding: 0;
+}
+.msf-rating-star.is-active,.msf-rating-star:hover {
+    color: #f59e0b;
+}
+.msf-alphabet {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.msf-alpha {
+    border: 1px solid #dbe2ea;
+    background: #fff;
+    border-radius: 5px;
+    padding: 7px 10px;
+    cursor: pointer;
+}
+.msf-alpha.is-active {
+    background: #34A853;
+    color: #fff;
+    border-color: #34A853;
+}
+.msf-visual-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.msf-visual-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #dbe2ea;
+    background: #fff;
+    padding: 7px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+.msf-visual-item.is-active {
+    border-color: #34A853;
+    box-shadow: 0 0 0 1px #34A853;
+}
+.msf-swatch {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border-radius: 6px;
+    background: var(--msf-swatch);
+    border: 1px solid rgba(0,0,0,.1);
+    background-size: cover;
+    background-position: center;
+}
+.msf-apply,.msf-external-apply {
+    margin-top: 14px;
+    border: 1px solid #34A853;
+    background: #34A853;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.msf-results-shell {
+    position: relative;
+}
+.msf-results-shell.is-loading:after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255,255,255,.65);
+    z-index: 5;
+}
+.msf-results-shell.is-loading:before {
+    content: '';
+    position: absolute;
+    z-index: 6;
+    top: 80px;
+    left: 50%;
+    width: 28px;
+    height: 28px;
+    margin-left: -14px;
+    border: 3px solid #dbe2ea;
+    border-top-color: #34A853;
+    border-radius: 50%;
+    animation: msfspin .7s linear infinite;
+}
+@keyframes msfspin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+.msf-results-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+.msf-reset {
+    border: 0;
+    background: transparent;
+    color: #34A853;
+    cursor: pointer;
+    text-decoration: underline;
+    padding: 4px;
+}
+.msf-results {
+    display: grid;
+    grid-template-columns: repeat(var(--msf-columns,3),minmax(0,1fr));
+    gap: 24px;
+}
+.msf-card {
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+}
+.msf-card-image {
+    display: block;
+    aspect-ratio: 4/3;
+    overflow: hidden;
+}
+.msf-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.msf-card-body {
+    padding: 18px;
+}
+.msf-card-title {
+    font-size: 20px;
+    line-height: 1.25;
+    margin: 0 0 9px;
+}
+.msf-card-title a {
+    text-decoration: none;
+    color: #111827;
+}
+.msf-card-price {
+    font-weight: 700;
+    margin: 0 0 9px;
+}
+.msf-card-excerpt {
+    color: #64748b;
+}
+.msf-empty {
+    grid-column: 1/-1;
+    padding: 36px;
+    text-align: center;
+    border: 1px dashed #cbd5e1;
+    border-radius: 8px;
+}
+.msf-pagination {
+    display: flex;
+    gap: 7px;
+    justify-content: center;
+    margin-top: 24px;
+}
+.msf-pagination button {
+    min-width: 38px;
+    height: 38px;
+    border: 1px solid #dbe2ea;
+    background: #fff;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.msf-pagination button.is-active {
+    background: #34A853;
+    color: #fff;
+    border-color: #34A853;
+}
+.msf-active-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.msf-active-chip {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    border: 0;
+    background: #eef2f7;
+    border-radius: 999px;
+    padding: 7px 10px;
+    cursor: pointer;
+}
+.msf-active-chip b {
+    font-size: 16px;
+}
+.msf-external-controls {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.msf-external-controls .msf-reset {
+    border: 1px solid #dbe2ea;
+    border-radius: 6px;
+    padding: 10px 16px;
+    text-decoration: none;
+}
+.msf-external-apply {
+    margin-top: 0;
+}
+@media(max-width:767px) {
+    .msf-results {
+        grid-template-columns: 1fr;
+    }
+    .msf-date-range {
+        align-items: stretch;
+        flex-direction: column;
+    }
+    .msf-date-range>span {
+        display: none;
+    }
+}
+/* v0.5 Checkboxes module */
+.msf-checkbox-icon {
+    display: none;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1;
+}
+.msf-option input:checked+.msf-control-ui .msf-checkbox-icon {
+    display: block;
+}
+.msf-option input:checked+.msf-control-ui:after {
+    display: none;
+}
+.msf-checkbox-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #dbe2ea;
+    border-radius: 7px;
+    padding: 0 10px;
+    margin-bottom: 12px;
+    background: #fff;
+}
+.msf-checkbox-search input {
+    width: 100%;
+    min-height: 40px;
+    border: 0!important;
+    outline: 0!important;
+    box-shadow: none!important;
+    background: transparent;
+}
+.msf-more-hidden {
+    display: none!important;
+}
+.msf-options.is-expanded .msf-more-hidden {
+    display: flex!important;
+}
+.msf-grouped-options.is-expanded>.msf-term-group.msf-more-hidden {
+    display: block!important;
+}
+.msf-more-toggle {
+    margin-top: 10px;
+    border: 0;
+    background: transparent;
+    padding: 0;
+    color: var(--msf-accent);
+    cursor: pointer;
+    text-decoration: underline;
+}
+.msf-checkbox-dropdown-toggle {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #dbe2ea;
+    border-radius: 7px;
+    background: #fff;
+    padding: 11px 13px;
+    cursor: pointer;
+    font: inherit;
+    color: inherit;
+}
+.msf-checkbox-dropdown-body {
+    padding-top: 12px;
+}
+.msf-filter.is-collapsed .msf-checkbox-dropdown-body {
+    display: none;
+}
+.msf-filter.is-collapsed .msf-collapse-icon {
+    transform: rotate(180deg);
+}
+.msf-collapse-icon {
+    display: inline-block;
+    transition: transform .2s ease;
+}
+.msf-options-scroll {
+    max-height: var(--msf-scroll-height,260px);
+    overflow: auto;
+    padding-right: 5px;
+}
+.msf-option.is-search-hidden {
+    display: none!important;
+}
+/* v0.5.1 layout + Elementor provider fixes */
+.msf-filter .msf-options {
+    display: flex!important;
+    flex-direction: var(--msf-layout-direction,column)!important;
+    flex-wrap: wrap;
+}
+.msf-filter.msf-layout-column .msf-options {
+    flex-direction: column!important;
+}
+.msf-filter.msf-layout-row .msf-options {
+    flex-direction: row!important;
+}
+.msf-elementor-no-results {
+    display: none;
+    padding: 18px 0;
+    font-size: 14px;
+}
+[data-msf-provider="elementor"].msf-provider-loading {
+    opacity: .55;
+    pointer-events: none;
+    transition: opacity .15s ease;
+}
+[data-msf-provider="elementor"] .msf-provider-hidden {
+    display: none!important;
+}
+/* v0.5.2 taxonomy hierarchy + collapsible groups */
+.msf-grouped-options {
+    display: flex!important;
+    flex-direction: column!important;
+    align-items: stretch!important;
+}
+.msf-term-group {
+    display: block;
+}
+.msf-term-parent-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+.msf-term-parent-row>.msf-option {
+    flex: 1 1 auto;
+}
+.msf-term-children {
+    display: flex;
+    flex-direction: column;
+    gap: var(--msf-child-gap,10px);
+    margin-top: 10px;
+    padding-left: 18px;
+}
+.msf-term-children[hidden] {
+    display: none!important;
+}
+.msf-term-collapse {
+    width: 20px;
+    height: 20px;
+    display: inline-grid;
+    place-items: center;
+    flex: 0 0 20px;
+    border: 0;
+    background: transparent;
+    padding: 0;
+    cursor: pointer;
+    color: inherit;
+    font: inherit;
+    line-height: 1;
+}
+.msf-term-collapse-icon {
+    font-size: 16px;
+    line-height: 1;
+}
+.msf-child-option {
+    margin-left: 0!important;
+}
+.msf-select-hierarchy {
+    display: grid;
+    gap: 12px;
+}
+.msf-select-level {
+    display: grid;
+    gap: 6px;
+}
+.msf-select-level-label {
+    font-weight: 600;
+}
+.msf-select {
+    appearance: auto;
+}
+.msf-provider-hidden {
+    display: none!important;
+}
+.msf-elementor-no-results {
+    padding: 18px;
+    text-align: center;
+}
+/* Maira Filters 0.7 hierarchy alignment: top-level parents align with regular items; descendants indent */
+.msf-grouped-options>.msf-term-group>.msf-term-parent-row {
+    position: relative;
+    padding-left: 0!important;
+}
+.msf-grouped-options>.msf-term-group>.msf-term-parent-row>.msf-term-collapse {
+    position: absolute;
+    right: calc(100% + 4px);
+    left: auto;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.msf-grouped-options>.msf-term-group>.msf-term-parent-row>.msf-parent-option {
+    margin-left: 0!important;
+}
+.msf-term-children {
+    padding-left: var(--msf-child-indent,18px);
+}
+.msf-term-children .msf-term-parent-row {
+    position: relative;
+}
+.msf-term-children .msf-term-parent-row>.msf-term-collapse {
+    position: absolute;
+    right: calc(100% + 4px);
+    top: 50%;
+    transform: translateY(-50%);
+}
+.msf-range-input-shell {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #dbe2ea;
+    border-radius: 7px;
+    background: #fff;
+    overflow: hidden;
+}
+.msf-range-input-shell input {
+    border: 0!important;
+    border-radius: 0!important;
+    box-shadow: none!important;
+    outline: 0!important;
+    background: transparent!important;
+    min-width: 0;
+    flex: 1;
+    padding: 0 10px;
+}
+.msf-range-input-prefix,.msf-range-input-suffix {
+    display: inline-flex;
+    align-items: center;
+    align-self: stretch;
+    padding: 0 8px;
+}
+.msf-range-input-divider {
+    flex: 0 0 auto;
+}
+.msf-range-wrap {
+    width: 100%;
+}
+.msf-dual-range input[type=range]::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #34A853;
+    border: 2px solid #fff;
+    box-shadow: 0 0 0 1px #94a3b8;
+    pointer-events: auto;
+    cursor: pointer;
+}
+/* Maira Filters 0.8 Date Range Filter */
+.msf-date-range {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    overflow: visible;
+}
+.msf-date-field {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+}
+.msf-date-display {
+    width: 100%;
+    min-height: 44px;
+    border: 1px solid #dbe2ea;
+    border-radius: 7px;
+    background: #fff;
+    padding: 10px 12px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+.msf-date-separator {
+    flex: 0 0 auto;
+}
+.msf-date-calendar {
+    position: absolute;
+    z-index: 9999;
+    top: 100%;
+    left: 0;
+    width: 300px;
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #dbe2ea;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 12px 30px rgba(15,23,42,.14);
+}
+.msf-date-calendar[hidden] {
+    display: none!important;
+}
+.msf-cal-head {
+    display: grid;
+    grid-template-columns: 34px 1fr 34px;
+    align-items: center;
+    margin-bottom: 8px;
+}
+.msf-cal-caption {
+    text-align: center;
+    font-weight: 600;
+}
+.msf-cal-nav {
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    line-height: 1;
+    padding: 5px;
+    font-size: 18px;
+}
+.msf-cal-weekdays,.msf-cal-days {
+    display: grid;
+    grid-template-columns: repeat(7,minmax(0,1fr));
+    gap: 3px;
+}
+.msf-cal-weekdays {
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    padding: 5px 0;
+}
+.msf-cal-weekdays span {
+    padding: 4px;
+}
+.msf-cal-day {
+    aspect-ratio: 1/1;
+    border: 1px solid transparent;
+    background: transparent;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 4px;
+    line-height: 1;
+}
+.msf-cal-day:hover {
+    background: #f1f5f9;
+}
+.msf-cal-day.is-current {
+    box-shadow: inset 0 0 0 1px #34A853;
+}
+.msf-cal-day.is-selected {
+    background: #34A853;
+    color: #fff;
+}
+.msf-cal-day.is-disabled {
+    opacity: .32;
+    cursor: not-allowed;
+}
+.msf-cal-blank {
+    display: block;
+}
+@media(max-width:767px) {
+    .msf-date-range {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .msf-date-separator {
+        display: none;
+    }
+    .msf-date-calendar {
+        width: min(300px,calc(100vw - 40px));
+    }
+}
+/* Maira Filters 0.9 Date Period Filter */
+.msf-date-period {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+.msf-period-picker-button,.msf-period-nav {
+    appearance: none;
+    background: #fff;
+    border: 1px solid #c7c7c7;
+    min-height: 36px;
+    cursor: pointer;
+}
+.msf-period-picker-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 12px;
+}
+.msf-period-nav {
+    width: 36px;
+    height: 36px;
+    display: inline-grid;
+    place-items: center;
+    font-size: 20px;
+    line-height: 1;
+    padding: 0;
+}
+.msf-period-nav:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
+.msf-period-calendar {
+    position: absolute;
+    z-index: 9999;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 300px;
+    max-width: min(92vw,420px);
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-shadow: 0 6px 18px rgba(0,0,0,.15);
+    padding: 10px;
+}
+.msf-period-cal-head {
+    display: grid;
+    grid-template-columns: 36px 1fr 36px;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 8px;
+}
+.msf-period-cal-nav {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    font-size: 20px;
+    padding: 4px;
+}
+.msf-period-cal-caption {
+    font-weight: 600;
+}
+.msf-period-weekdays,.msf-period-days {
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    gap: 2px;
+    text-align: center;
+}
+.msf-period-weekdays {
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+.msf-period-weekdays span {
+    padding: 5px 2px;
+}
+.msf-period-day {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    padding: 7px 3px;
+    min-width: 28px;
+}
+.msf-period-day:hover {
+    background: #f2f5f7;
+}
+.msf-period-day.is-in-range {
+    background: #e6f5fb;
+}
+.msf-period-day.is-active {
+    background: #7bc4e7;
+    color: #fff;
+}
+.msf-period-day.is-current {
+    font-weight: 700;
+}
+.msf-period-day.is-disabled {
+    opacity: .3;
+    cursor: not-allowed;
+}
+.msf-period-cal-blank {
+    display: block;
+}
+/* Maira Filters 0.10 Radio Filter */
+.msf-type-radio .msf-control-ui {
+    border-radius: 50%;
+    transform: translate(var(--msf-radio-x,0),var(--msf-radio-y,0));
+}
+.msf-type-radio .msf-checkbox-icon {
+    display: none!important;
+}
+.msf-type-radio .msf-option input[type=radio]:checked+.msf-control-ui:after {
+    content: '';
+    display: block;
+    width: 42%;
+    height: 42%;
+    border-radius: 50%;
+    background: currentColor;
+    color: inherit;
+}
+.msf-type-radio .msf-radio-all {
+    order: -1;
+}
+\n/* Maira Filters 0.11 Rating Filter */
+.msf-type-rating .msf-rating {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+.msf-type-rating .msf-rating-star {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    padding: 0;
+    line-height: 1;
+    cursor: pointer;
+    color: #cbd5e1;
+    fill: currentColor;
+    display: inline-grid;
+    place-items: center;
+    transition: color .15s ease,fill .15s ease,transform .15s ease;
+}
+.msf-type-rating .msf-rating-star i,.msf-type-rating .msf-rating-star svg,.msf-type-rating .msf-rating-glyph {
+    display: block;
+    pointer-events: none;
+}
+.msf-type-rating .msf-rating-star.is-active {
+    color: #f59e0b;
+    fill: currentColor;
+}
+.msf-type-rating .msf-rating-star.is-preview {
+    color: #f59e0b;
+    fill: currentColor;
+}
+.msf-type-rating .msf-rating-star:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+    border-radius: 3px;
+}
+/* Maira Filters 0.12 Alphabet + clearable date controls + external Apply/Reset */
+.msf-type-alphabet .msf-alphabet {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+}
+.msf-type-alphabet .msf-alpha {
+    appearance: none;
+    border: 1px solid #dbe2ea;
+    background: #fff;
+    border-radius: 5px;
+    padding: 7px 10px;
+    cursor: pointer;
+    line-height: 1.2;
+}
+.msf-type-alphabet .msf-alpha.is-active {
+    background: #34A853;
+    color: #fff;
+    border-color: #34A853;
+}
+.msf-date-field .msf-date-display {
+    padding-right: 34px;
+}
+.msf-date-clear {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 22px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    opacity: .55;
+    font-size: 18px;
+    line-height: 1;
+    padding: 0;
+    z-index: 2;
+}
+.msf-date-clear:hover {
+    opacity: 1;
+}
+.msf-period-clear {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 1;
+    min-width: 24px;
+    min-height: 32px;
+    opacity: .55;
+    padding: 0 4px;
+}
+.msf-period-clear:hover {
+    opacity: 1;
+}
+.msf-external-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.msf-external-controls .msf-external-apply,.msf-external-controls .msf-reset {
+    appearance: none;
+    cursor: pointer;
+    padding: 10px 16px;
+    border-radius: 6px;
+}
+.msf-external-controls .msf-reset {
+    border: 1px solid #cbd5e1;
+    background: #fff;
+    color: #1f2937;
+}
+/* Visual filter + shared additional-settings support */
+.msf-visual-item.is-search-hidden {
+    display: none!important;
+}
+.msf-visual-label {
+    display: inline-block;
+}
+.msf-visual-item .msf-swatch {
+    flex: 0 0 auto;
+}
+.msf-visual-item[aria-pressed="true"] {
+    outline: 0;
+}
+.msf-visual-options.msf-options {
+    display: flex;
+}
+.msf-visual-options.is-expanded .msf-more-hidden {
+    display: flex!important;
+}
+/* v0.14.1: visual layout/count fixes */
+.msf-visual-options {
+    display: flex!important;
+}
+.msf-visual-item .msf-visual-count {
+    margin-left: auto;
+    opacity: .62;
+    font-size: .9em;
+}
+/* Maira Filters utility widgets */
+.msf-utility {
+    box-sizing: border-box;
+}
+.msf-sorting-widget {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.msf-sorting-select {
+    max-width: 100%;
+}
+.msf-active-filters {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.msf-active-list {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.msf-active-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+.msf-active-chip b {
+    font-weight: 400;
+    line-height: 1;
+}
+.msf-active-tags .msf-active-chip {
+    border-radius: 999px;
+}
+.msf-utility-pagination {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+.msf-utility-pagination button {
+    cursor: pointer;
+}
+.msf-utility-pagination button:disabled {
+    cursor: default;
+    opacity: .5;
+}
+.msf-page-gap {
+    padding: 0 2px;
+}
+.msf-provider-hidden,.msf-utility-page-hidden {
+    display: none!important;
+}
+.msf-remove-filters {
+    cursor: pointer;
+}
+/* v0.16.4 polished Maira Filters defaults — intentionally low specificity so Elementor Style controls override them. */
+.msf-filter {
+    --msf-accent: #34A853;
+    font-size: 14px;
+    line-height: 1.45;
+}
+.msf-filter-label {
+    font-weight: 600;
+    color: #202124;
+    margin-bottom: 10px;
+}
+.msf-options {
+    gap: 9px;
+}
+.msf-option {
+    min-height: 28px;
+    color: #202124;
+    transition: color .15s ease;
+}
+.msf-option:hover {
+    color: #137333;
+}
+.msf-control-ui {
+    width: 18px;
+    height: 18px;
+    border-color: #cfd5dc;
+    border-radius: 5px;
+    box-shadow: 0 1px 2px rgba(60,64,67,.06);
+    transition: border-color .15s ease,background .15s ease,box-shadow .15s ease;
+}
+.msf-option:hover .msf-control-ui {
+    border-color: #34A853;
+    box-shadow: 0 0 0 2px rgba(52,168,83,.10);
+}
+.msf-select,.msf-search-wrap,.msf-date-range input,.msf-date-display,.msf-range-input-shell {
+    border-color: #d7dce2;
+    border-radius: 9px;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(60,64,67,.04);
+    transition: border-color .15s ease,box-shadow .15s ease;
+}
+.msf-select:hover,.msf-search-wrap:hover,.msf-date-range input:hover,.msf-date-display:hover,.msf-range-input-shell:hover {
+    border-color: #b9c1ca;
+}
+.msf-select:focus,.msf-search-wrap:focus-within,.msf-date-range input:focus,.msf-range-input-shell:focus-within {
+    border-color: #34A853;
+    box-shadow: 0 0 0 3px rgba(52,168,83,.12);
+    outline: 0;
+}
+.msf-checkbox-dropdown-toggle {
+    border-color: #d7dce2;
+    border-radius: 9px;
+    box-shadow: 0 1px 2px rgba(60,64,67,.04);
+}
+.msf-checkbox-dropdown-toggle:hover {
+    border-color: #34A853;
+}
+.msf-range-track {
+    background: #e8eaed;
+}
+.msf-range-fill {
+    background: #34A853;
+}
+.msf-dual-range input[type=range]::-webkit-slider-thumb {
+    background: #34A853;
+    box-shadow: 0 0 0 1px #8ab4a0;
+}
+.msf-dual-range input[type=range]::-moz-range-thumb {
+    background: #34A853;
+    box-shadow: 0 0 0 1px #8ab4a0;
+}
+.msf-alpha {
+    border-color: #d7dce2;
+    border-radius: 7px;
+    transition: .15s ease;
+}
+.msf-alpha:hover {
+    border-color: #34A853;
+    color: #137333;
+}
+.msf-alpha.is-active {
+    background: #34A853;
+    border-color: #34A853;
+    color: #fff;
+}
+.msf-visual-item {
+    border-color: #d7dce2;
+    border-radius: 9px;
+    transition: border-color .15s ease,box-shadow .15s ease,transform .15s ease;
+}
+.msf-visual-item:hover {
+    border-color: #34A853;
+    box-shadow: 0 2px 8px rgba(60,64,67,.10);
+}
+.msf-visual-item.is-active {
+    border-color: #34A853;
+    box-shadow: 0 0 0 2px rgba(52,168,83,.16);
+}
+.msf-apply,.msf-external-apply {
+    background: #34A853;
+    border-color: #34A853;
+    border-radius: 8px;
+    font-weight: 600;
+    box-shadow: 0 1px 2px rgba(60,64,67,.12);
+    transition: background .15s ease,border-color .15s ease,transform .15s ease;
+}
+.msf-apply:hover,.msf-external-apply:hover {
+    background: #2d9147;
+    border-color: #2d9147;
+}
+.msf-reset {
+    color: #137333;
+}
+.msf-active-chip {
+    background: #eef7f0;
+    color: #202124;
+    border: 1px solid #d9eadc;
+}
+.msf-active-chip:hover {
+    border-color: #34A853;
+}
+.msf-pagination button {
+    border-color: #d7dce2;
+    border-radius: 8px;
+}
+.msf-pagination button:hover {
+    border-color: #34A853;
+    color: #137333;
+}
+.msf-pagination button.is-active {
+    background: #34A853;
+    border-color: #34A853;
+    color: #fff;
+}
+.msf-cal-day.is-current {
+    box-shadow: inset 0 0 0 1px #34A853;
+}
+.msf-cal-day.is-selected {
+    background: #34A853;
+    color: #fff;
+}
+/* Maira Filters 0.16.13 style-only fixes: hierarchy collapse hover, sorting arrow spacing, search focus */
+.msf-term-collapse {
+    border: 1px solid transparent;
+    transition: background-color .15s ease,border-color .15s ease,color .15s ease,box-shadow .15s ease;
+}
+.msf-term-collapse:hover {
+    background-color: #34A853;
+    color: #fff;
+    border-color: #34A853;
+}
+/* Use our own sorting chevron so right spacing is predictable and Elementor padding does not pin it to the edge. */
+.msf-sorting-select {
+    -webkit-appearance: none;
+    appearance: none;
+    padding-right: 38px;
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    background-size: 12px auto;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23202124' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+/* Keep focus decoration on the Maira Filters search wrapper only; prevent browser/Elementor from drawing a second inner focus border. */
+.msf-search-wrap .msf-search,
+.msf-search-wrap .msf-search:hover,
+.msf-search-wrap .msf-search:focus,
+.msf-search-wrap .msf-search:focus-visible,
+.msf-search-wrap .msf-search:active {
+    border: 0!important;
+    outline: 0!important;
+    box-shadow: none!important;
+    background: transparent!important;
+    -webkit-appearance: none;
+    appearance: none;
+}
+.msf-search-wrap:focus-within {
+    border-color: #34A853;
+    outline: 0;
+}
+/* Maira Filters 0.16.14: sorting select focus uses one controllable border instead of browser blue outline. */
+.msf-sorting-select:focus,
+.msf-sorting-select:focus-visible {
+    outline: none!important;
+    border-color: #34A853;
+    box-shadow: 0 0 0 1px #34A853;
+}

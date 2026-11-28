@@ -1,0 +1,177 @@
+/* Maira Filters Elementor widget icons.
+   PNG files are used as masks so the icon follows Elementor's current text color.
+   This makes them dark in light UI and light in dark UI automatically. */
+.elementor-element .maira-icon-checkboxes,
+.elementor-element .maira-icon-select,
+.elementor-element .maira-icon-range,
+.elementor-element .maira-icon-check-range,
+.elementor-element .maira-icon-date-range,
+.elementor-element .maira-icon-date-period,
+.elementor-element .maira-icon-radio,
+.elementor-element .maira-icon-rating,
+.elementor-element .maira-icon-alphabet,
+.elementor-element .maira-icon-search,
+.elementor-element .maira-icon-visual,
+.elementor-panel .maira-icon-checkboxes,
+.elementor-panel .maira-icon-select,
+.elementor-panel .maira-icon-range,
+.elementor-panel .maira-icon-check-range,
+.elementor-panel .maira-icon-date-range,
+.elementor-panel .maira-icon-date-period,
+.elementor-panel .maira-icon-radio,
+.elementor-panel .maira-icon-rating,
+.elementor-panel .maira-icon-alphabet,
+.elementor-panel .maira-icon-search,
+.elementor-panel .maira-icon-visual {
+    display: inline-block!important;
+    width: 30px!important;
+    height: 30px!important;
+    background-color: currentColor!important;
+    background-image: none!important;
+    background-repeat: no-repeat!important;
+    background-position: center!important;
+    background-size: contain!important;
+    font-family: inherit!important;
+    line-height: 1!important;
+    vertical-align: middle;
+    opacity: .96;
+}
+.elementor-panel .maira-icon-checkboxes:before,
+.elementor-panel .maira-icon-select:before,
+.elementor-panel .maira-icon-range:before,
+.elementor-panel .maira-icon-check-range:before,
+.elementor-panel .maira-icon-date-range:before,
+.elementor-panel .maira-icon-date-period:before,
+.elementor-panel .maira-icon-radio:before,
+.elementor-panel .maira-icon-rating:before,
+.elementor-panel .maira-icon-alphabet:before,
+.elementor-panel .maira-icon-search:before,
+.elementor-panel .maira-icon-visual:before {
+    content: none!important;
+}
+.maira-icon-checkboxes {
+    -webkit-mask: url('icons/checkboxes.png') center/contain no-repeat;
+    mask: url('icons/checkboxes.png') center/contain no-repeat;
+}
+.maira-icon-select {
+    -webkit-mask: url('icons/select.png') center/contain no-repeat;
+    mask: url('icons/select.png') center/contain no-repeat;
+}
+.maira-icon-range {
+    -webkit-mask: url('icons/range.png') center/contain no-repeat;
+    mask: url('icons/range.png') center/contain no-repeat;
+}
+.maira-icon-check-range {
+    -webkit-mask: url('icons/check-range.png') center/contain no-repeat;
+    mask: url('icons/check-range.png') center/contain no-repeat;
+}
+.maira-icon-date-range {
+    -webkit-mask: url('icons/date-range.png') center/contain no-repeat;
+    mask: url('icons/date-range.png') center/contain no-repeat;
+}
+.maira-icon-date-period {
+    -webkit-mask: url('icons/date-period.png') center/contain no-repeat;
+    mask: url('icons/date-period.png') center/contain no-repeat;
+}
+.maira-icon-radio {
+    -webkit-mask: url('icons/radio.png') center/contain no-repeat;
+    mask: url('icons/radio.png') center/contain no-repeat;
+}
+.maira-icon-rating {
+    -webkit-mask: url('icons/rating.png') center/contain no-repeat;
+    mask: url('icons/rating.png') center/contain no-repeat;
+}
+.maira-icon-alphabet {
+    -webkit-mask: url('icons/alphabet.png') center/contain no-repeat;
+    mask: url('icons/alphabet.png') center/contain no-repeat;
+}
+.maira-icon-search {
+    -webkit-mask: url('icons/search.png') center/contain no-repeat;
+    mask: url('icons/search.png') center/contain no-repeat;
+}
+.maira-icon-visual {
+    -webkit-mask: url('icons/visual.png') center/contain no-repeat;
+    mask: url('icons/visual.png') center/contain no-repeat;
+}
+/* Fallback for browsers without mask support: use the PNG directly, then invert in common dark editor modes. */
+@supports not ((-webkit-mask-image:url('icons/checkboxes.png')) or (mask-image:url('icons/checkboxes.png'))) {
+    .maira-icon-checkboxes {
+        background-image: url('icons/checkboxes.png')!important;
+    }
+    .maira-icon-select {
+        background-image: url('icons/select.png')!important;
+    }
+    .maira-icon-range {
+        background-image: url('icons/range.png')!important;
+    }
+    .maira-icon-check-range {
+        background-image: url('icons/check-range.png')!important;
+    }
+    .maira-icon-date-range {
+        background-image: url('icons/date-range.png')!important;
+    }
+    .maira-icon-date-period {
+        background-image: url('icons/date-period.png')!important;
+    }
+    .maira-icon-radio {
+        background-image: url('icons/radio.png')!important;
+    }
+    .maira-icon-rating {
+        background-image: url('icons/rating.png')!important;
+    }
+    .maira-icon-alphabet {
+        background-image: url('icons/alphabet.png')!important;
+    }
+    .maira-icon-search {
+        background-image: url('icons/search.png')!important;
+    }
+    .maira-icon-visual {
+        background-image: url('icons/visual.png')!important;
+    }
+    body.e-dark-mode [class*='maira-icon-'],body.elementor-editor-dark-mode [class*='maira-icon-'],html.e-dark-mode [class*='maira-icon-'] {
+        filter: brightness(0) invert(1);
+    }
+}
+/* v0.16.4 additional utility widget icons */
+.elementor-element .maira-icon-sort,
+.elementor-element .maira-icon-active-tags,
+.elementor-panel .maira-icon-sort,
+.elementor-panel .maira-icon-active-tags {
+    display: inline-block!important;
+    width: 30px!important;
+    height: 30px!important;
+    background-color: currentColor!important;
+    background-image: none!important;
+    background-repeat: no-repeat!important;
+    background-position: center!important;
+    background-size: contain!important;
+    font-family: inherit!important;
+    line-height: 1!important;
+    vertical-align: middle;
+    opacity: .96;
+}
+.elementor-panel .maira-icon-sort:before,
+.elementor-panel .maira-icon-active-tags:before {
+    content: none!important;
+}
+.maira-icon-sort {
+    -webkit-mask: url('icons/sort.png') center/contain no-repeat;
+    mask: url('icons/sort.png') center/contain no-repeat;
+}
+.maira-icon-active-tags {
+    -webkit-mask: url('icons/active-tags.png') center/contain no-repeat;
+    mask: url('icons/active-tags.png') center/contain no-repeat;
+}
+@supports not ((-webkit-mask-image:url('icons/sort.png')) or (mask-image:url('icons/sort.png'))) {
+    .maira-icon-sort {
+        background-image: url('icons/sort.png')!important;
+    }
+    .maira-icon-active-tags {
+        background-image: url('icons/active-tags.png')!important;
+    }
+    body.e-dark-mode .maira-icon-sort,body.e-dark-mode .maira-icon-active-tags,
+  body.elementor-editor-dark-mode .maira-icon-sort,body.elementor-editor-dark-mode .maira-icon-active-tags,
+  html.e-dark-mode .maira-icon-sort,html.e-dark-mode .maira-icon-active-tags {
+        filter: brightness(0) invert(1);
+    }
+}
